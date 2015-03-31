@@ -12,6 +12,8 @@ http://reddittext.com/
 
 Tool to read:  http://www.reddit.com/r/csshelp/wiki/showsidebar
 
+G TAA/about/stylesheet
+
 HOLY W00T BATMAN!  http://www.reddit.com/r/SelectorLegend
 
 http://www.reddit.com/r/csshelp+reddithax+redditdev
