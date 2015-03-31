@@ -2,6 +2,7 @@ bot
 
 http://www.reddit.com/r/redditdev/comments/2bc04n/how_to_build_a_reddit_bot_noob_friendly/
 
+Sidebar modding bot:  http://www.reddit.com/r/smashbros/wiki/streams
 power user:
 
 http://www.reddit.com/wiki/nifty
