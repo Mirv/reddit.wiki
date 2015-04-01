@@ -9,6 +9,8 @@ http://www.reddit.com/wiki/nifty
 
 CSS subreddit:
 
+Test things here: http://www.w3schools.com/css/tryit.asp?filename=trycss_list-style-image_crossbrow
+
 http://reddittext.com/
 
 Tool to read:  http://www.reddit.com/r/csshelp/wiki/showsidebar
