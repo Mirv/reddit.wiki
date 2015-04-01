@@ -2,11 +2,11 @@ http://www.w3schools.com/css/tryit.asp?filename=trycss_list-style-image_crossbro
 <style>
 
 .side{
-   background: #ffffff
+   background: #ffffff;
 }
 
 .side .md {
-   background: #dfd8d8
+   background: #dfd8d8;
 }
 
 /** This is the master list **/
@@ -36,7 +36,7 @@ http://www.w3schools.com/css/tryit.asp?filename=trycss_list-style-image_crossbro
 .side .md  ul:hover ul,
 .side .md  ul:hover {
 
-    background: #c8c2c2
+    background: #c8c2c2;
     text-align: left;
 
     padding-left: 10px;
