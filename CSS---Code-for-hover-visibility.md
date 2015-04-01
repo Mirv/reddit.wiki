@@ -1,8 +1,5 @@
 Test here:  http://www.w3schools.com/css/tryit.asp?filename=trycss_list-style-image_crossbrow
 
-<!DOCTYPE html>
-<html>
-<head>
 <style>
 
 ul ul{
@@ -55,5 +52,3 @@ ModPack|Easy install - <a href="http://aslain.com/index.php?/forum/2-downloads-i
 </ul></ul>
 
 </div>
-</body>
-</html>
