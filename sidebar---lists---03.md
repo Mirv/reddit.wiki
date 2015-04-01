@@ -9,7 +9,7 @@
 Battle Summaries
 *  No direct links to replay files, use [WoTReplays](http://www.wotreplays.org/). 
 *  Don't post end of game score cards, use [Gfycat](https://gfycat.com/) or [Imgur](http://imgur.com/).
-*  No selling or trading| In-game bonus accounts, codes or gold.
+*  No selling or trading; In-game bonus accounts, codes or gold.
 *  Images; When posting pictures/gifs, use [Gfycat](https://gfycat.com/) or [Imgur](http://imgur.com/).
 *  YouTube or Twitch; Users need 20+ karma and be 20+ days old.
 *  Memes etc;  No memes, reaction gifs, rage comics, etc.
