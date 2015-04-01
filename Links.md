@@ -15,6 +15,7 @@ http://reddittext.com/
 
 Tool to read:  http://www.reddit.com/r/csshelp/wiki/showsidebar
 
+http://www.reddit.com/r/csshelp/comments/282c33/hide_list_elements/
 G TAA/about/stylesheet
 
 HOLY W00T BATMAN!  http://www.reddit.com/r/SelectorLegend
