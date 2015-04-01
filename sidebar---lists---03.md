@@ -19,7 +19,7 @@
     * Sign up for free tanks; On North American servers sign up with code, "WOTREDDIT" for 7 days of premium time, 500 gold and a T2 Light Tank.
     * Pick flair;  that matches your server group or clan and enter your WoT-username. 
     * Chat with us; Join the World of Tanks chat channel "RDDT".
-    * Talk with us; Join [Teamspeak 3](http://www.teamspeak.com/)server to speak & hear us.
+    * Talk with us; Join [Teamspeak 3](http://www.teamspeak.com/) server to speak & hear us.
     * Apply to Join; Apply for any of the EU, NA or SEA clans.  There is a teamspeak 3 recruitment channel on our server.
     * Read these ... this [First](http://www.reddit.com/r/WorldofTanks/comments/2bumxm/wot_guide_for_all_colors_of_wn8/), read this [next](http://www.reddit.com/r/WorldofTanks/comments/2ehnx3/quick_guide_for_starting_out_first_3k_battles/).
   *  ModPack:  Easy install - [Aslain's](http://aslain.com/index.php?/forum/2-downloads-important-info/)
