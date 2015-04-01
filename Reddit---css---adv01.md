@@ -3,6 +3,7 @@
  *  Assign rest of borders to lists (top / bottom / sides)
  *  Find better colors?
  *  
+ **/
 .side{
    background: #ffffff
 }
