@@ -1,7 +1,5 @@
 /* April 8th 2015 */
-`
-
-
+.side .md{     background: #000000; }
 
 /***** End on hover list class *****/
 /***** End on hover list class *****/
@@ -17,6 +15,7 @@
     list-style-type: none;
     padding-left:0;
     text-align: center;
+    font-weight:  2em;
     color: #999999;
 }
 
@@ -28,6 +27,7 @@
     color: #000000;
     text-align: left;
     display: none;
+    padding-left: 3px;
 }
 
 
@@ -35,7 +35,6 @@
 
 .side .md ul.li:hover {
     background: #646161;
-    padding-left: 20px;
     /**  Set starting point of where to measure text alignment AND bullets to inner edge of divs  **/
     list-style-position: inside;
     /**  Gives back bullets as we removed in parent list section  **/
@@ -55,7 +54,6 @@
     display: block;
 }
 
-/***** End on hover list class *****/
-/***** End on hover list class *****/
 
-`
+/***** End on hover list class *****/
+/***** End on hover list class *****/
