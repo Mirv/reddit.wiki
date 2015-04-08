@@ -1,6 +1,4 @@
-/*  4/8/15  */
-/** Working separation of the upper list and lower list to handle different formats **/
-
+/* April 8th 2015 */
 
 
 /***** End on hover list class *****/
@@ -47,7 +45,7 @@
 .side .md ul:hover ul {
     background: #F2F2F2;
     text-align: left;
-    padding-left: 20px;
+    padding-left: 5px;
     /**  Set starting point of where to measure text alignment AND bullets to inner edge of divs  **/
     list-style-position: inside;
     /**  Gives back bullets as we removed in parent list section  **/
@@ -57,6 +55,3 @@
 
 /***** End on hover list class *****/
 /***** End on hover list class *****/
-
-
-
