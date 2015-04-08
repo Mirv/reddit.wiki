@@ -15,9 +15,8 @@
     background: #000000; 
     /**  Remove bullets on lists  **/
     list-style-type: none;
-    padding-left:0;
+    padding: 4px 0px 4px 0px;
     text-align: center;
-    font-weight:  2em;
     color: #999999;
 }
 
@@ -29,7 +28,6 @@
     color: #000000;
     text-align: left;
     display: none;
-    padding-left: 3px;
 }
 
 
@@ -41,6 +39,7 @@
     list-style-position: inside;
     /**  Gives back bullets as we removed in parent list section  **/
     display: block;
+    padding-left: 5px;
 }
 
 /** This is the child list: state revealed ** Part 2 **/
@@ -48,7 +47,7 @@
 .side .md ul:hover ul {
     background: #F2F2F2;
     text-align: left;
-    padding-left: 5px;
+    padding-left: 10px;
     /**  Set starting point of where to measure text alignment AND bullets to inner edge of divs  **/
     list-style-position: inside;
     /**  Gives back bullets as we removed in parent list section  **/
@@ -59,4 +58,5 @@
 
 /***** End on hover list class *****/
 /***** End on hover list class *****/
+
 '
