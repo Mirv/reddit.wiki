@@ -1,3 +1,7 @@
+/* Old */
+
+
+
 /* Code to add sticky note announcement at the top
  div.content {
      margin-top:50px;
