@@ -1,38 +1,29 @@
-*  bot:  [Link](http://www.reddit.com/r/redditdev/comments/2bc04n/how_to_build_a_reddit_bot_noob_friendly/)
+Tools:
+
+*  Test things here: [Link](http://www.w3schools.com/css/tryit.asp?filename=trycss_list-style-image_crossbrow)
+*  To read sidebars:  [Link](http://www.reddit.com/r/csshelp/wiki/showsidebar)
+*  bot - beginner bot:  [Link](http://www.reddit.com/r/redditdev/comments/2bc04n/how_to_build_a_reddit_bot_noob_friendly/)
+*  bot - Sidebar modding:  [Link](http://www.reddit.com/r/smashbros/wiki/streams)
+
+Examples:
+
 *  icons holding place & another image rises up from below as you mouse over:  [Link](http://www.reddit.com/r/nba)
+*  [Link](http://www.reddit.com/r/GTAA/about/stylesheet)
+*  [Link](http://www.reddit.com/r/funny/about/stylesheet) /* Overly complicated table for mouse over */
+*  Button design:  http://www.reddit.com/r/AnimePhoneWallpapers/
 
-Sidebar modding bot:  http://www.reddit.com/r/smashbros/wiki/streams
-power user:
+Power User:  
 
-http://www.reddit.com/wiki/nifty
+[Link](http://www.reddit.com/wiki/nifty)
+[Link](http://reddittext.com/)
 
-CSS subreddit:
+Learn:
 
-Test things here: http://www.w3schools.com/css/tryit.asp?filename=trycss_list-style-image_crossbrow
+*  [Link](http://www.htmldog.com/guides/css/beginner/)
+*  HOLY W00T BATMAN!  [Link](http://www.reddit.com/r/SelectorLegend)
+*  [Link](http://www.reddit.com/r/csshelp/wiki/selectors#wiki_html)
+*  Tables:  http://www.reddit.com/r/tabled/wiki/table-format
 
-http://reddittext.com/
-
-Tool to read:  http://www.reddit.com/r/csshelp/wiki/showsidebar
-
-http://www.reddit.com/r/csshelp/comments/282c33/hide_list_elements/
-G TAA/about/stylesheet
-
-HOLY W00T BATMAN!  http://www.reddit.com/r/SelectorLegend
-
-http://www.reddit.com/r/csshelp+reddithax+redditdev
-
-http://www.reddit.com/r/csshelp
-
-http://www.reddit.com/r/csshelp/wiki/selectors#wiki_html
-
-http://www.reddit.com/r/funny/about/stylesheet
-
-http://www.htmldog.com/guides/css/beginner/
-
-Tables:  http://www.reddit.com/r/tabled/wiki/table-format
-
-Button design:  http://www.reddit.com/r/AnimePhoneWallpapers/
+*  Multi Reddit: [Link](http://www.reddit.com/r/csshelp+reddithax+redditdev+modhelp)
 
 Tables
-
-http://www.reddit.com/r/LaTeX/comments/2ohf3z/how_do_i_properly_put_lists_in_a_table_with_rows/
