@@ -1,6 +1,5 @@
-bot
-
-http://www.reddit.com/r/redditdev/comments/2bc04n/how_to_build_a_reddit_bot_noob_friendly/
+*  bot:  [Link](http://www.reddit.com/r/redditdev/comments/2bc04n/how_to_build_a_reddit_bot_noob_friendly/)
+*  icons holding place & another image rises up from below as you mouse over:  [Link](http://www.reddit.com/r/nba)
 
 Sidebar modding bot:  http://www.reddit.com/r/smashbros/wiki/streams
 power user:
