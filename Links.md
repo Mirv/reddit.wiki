@@ -19,7 +19,7 @@ Power User:
 
 Learn:
 
-*  [Link](http://www.htmldog.com/guides/css/beginner/)
+*  Beginner CSS:  [Link](http://www.htmldog.com/guides/css/beginner/)
 *  HOLY W00T BATMAN!  [Link](http://www.reddit.com/r/SelectorLegend)
 *  HMTL - Selectors:  [Link](http://www.reddit.com/r/csshelp/wiki/selectors#wiki_html)
 *  Tables:  http://www.reddit.com/r/tabled/wiki/table-format
