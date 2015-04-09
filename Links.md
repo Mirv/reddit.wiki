@@ -8,22 +8,22 @@ Tools:
 Examples:
 
 *  icons holding place & another image rises up from below as you mouse over:  [Link](http://www.reddit.com/r/nba)
-*  [Link](http://www.reddit.com/r/GTAA/about/stylesheet)
-*  [Link](http://www.reddit.com/r/funny/about/stylesheet) /* Overly complicated table for mouse over */
+*  GTAA  [Link](http://www.reddit.com/r/GTAA/about/stylesheet)
+*  Funny - Table mouse over design [Link](http://www.reddit.com/r/funny/about/stylesheet) /* Overly complicated table for mouse over */
 *  Button design:  http://www.reddit.com/r/AnimePhoneWallpapers/
 
 Power User:  
 
-[Link](http://www.reddit.com/wiki/nifty)
-[Link](http://reddittext.com/)
+*  Nifty:  [Link](http://www.reddit.com/wiki/nifty)
+*  Reddit Text:  [Link](http://reddittext.com/)
 
 Learn:
 
 *  [Link](http://www.htmldog.com/guides/css/beginner/)
 *  HOLY W00T BATMAN!  [Link](http://www.reddit.com/r/SelectorLegend)
-*  [Link](http://www.reddit.com/r/csshelp/wiki/selectors#wiki_html)
+*  HMTL - Selectors:  [Link](http://www.reddit.com/r/csshelp/wiki/selectors#wiki_html)
 *  Tables:  http://www.reddit.com/r/tabled/wiki/table-format
 
-*  Multi Reddit: [Link](http://www.reddit.com/r/csshelp+reddithax+redditdev+modhelp)
+Get Help
 
-Tables
+*  Multi Reddit: [Link](http://www.reddit.com/r/csshelp+reddithax+redditdev+modhelp)
