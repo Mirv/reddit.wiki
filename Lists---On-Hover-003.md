@@ -1,10 +1,10 @@
-/* April 8th 2015 */
+/* April 13th 2015 */
 
-'
+
 .side .md{     background: #000000; }
 
-/***** End on hover list class *****/
-/***** End on hover list class *****/
+/***** Begin on:hover list class *****/
+/***** Begin on:hover list class *****/
 
 /** This is the master list **/
 
@@ -15,7 +15,7 @@
     background: #000000; 
     /**  Remove bullets on lists  **/
     list-style-type: none;
-    padding: 4px 0px 4px 0px;
+    padding: 4px 0px;
     text-align: center;
     color: #999999;
 }
@@ -33,7 +33,10 @@
 
 /** This is the child list: state revealed ** Part 1 **/
 
-.side .md ul.li:hover {
+
+/* Changed this from ul:li to ul:hover? */
+
+.side .md ul.ul:hover {
     background: #646161;
     /**  Set starting point of where to measure text alignment AND bullets to inner edge of divs  **/
     list-style-position: inside;
@@ -47,11 +50,11 @@
 .side .md ul:hover ul {
     background: #F2F2F2;
     text-align: left;
-    padding-left: 10px;
     /**  Set starting point of where to measure text alignment AND bullets to inner edge of divs  **/
     list-style-position: inside;
     /**  Gives back bullets as we removed in parent list section  **/
     list-style-type: disc;
+    padding: 8px 10px;
     display: block;
 }
 
@@ -59,4 +62,3 @@
 /***** End on hover list class *****/
 /***** End on hover list class *****/
 
-'
