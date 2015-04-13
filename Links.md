@@ -1,3 +1,5 @@
+Start here tomorrow:  http://www.htmldog.com/guides/css/advanced/transitions/
+
 Tools:
 
 *  Test things here: [Link](http://www.w3schools.com/css/tryit.asp?filename=trycss_list-style-image_crossbrow)
