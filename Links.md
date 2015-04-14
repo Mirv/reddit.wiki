@@ -3,6 +3,7 @@ Start here tomorrow:  http://www.htmldog.com/guides/css/advanced/transitions/
 Tools:
 
 *  Test things here: [Link](http://www.w3schools.com/css/tryit.asp?filename=trycss_list-style-image_crossbrow)
+*  Convert markdown to html for testing:  http://daringfireball.net/projects/markdown/dingus
 *  To read sidebars:  [Link](http://www.reddit.com/r/csshelp/wiki/showsidebar)
 *  bot - beginner bot:  [Link](http://www.reddit.com/r/redditdev/comments/2bc04n/how_to_build_a_reddit_bot_noob_friendly/)
 *  bot - Sidebar modding:  [Link](http://www.reddit.com/r/smashbros/wiki/streams)
